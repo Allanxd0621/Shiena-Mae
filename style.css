@@ -1,15 +1,8 @@
-body {
-  font-family: "Poppins", sans-serif;
-  margin: 0;
-  background-color: #fffafc;
-  color: #333;
-  line-height: 1.6;
-}
-
+\/* 🌸 HEADER */
 header {
   background: #ffffff;
   box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-  padding: 1rem 3rem;
+  padding: 1rem 2rem;
   position: sticky;
   top: 0;
   z-index: 1000;
@@ -19,10 +12,11 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
 }
 
 .logo h1 {
-  font-family:cursive;
+  font-family: "Poppins", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   color: #e91e63;
@@ -37,7 +31,7 @@ header {
 .nav-links a {
   text-decoration: none;
   color: #333;
-  margin: 0 20px;
+  margin: 0 15px;
   font-weight: 500;
   transition: color 0.3s ease;
 }
@@ -46,13 +40,13 @@ header {
   color: #e91e63;
 }
 
-
+/* 🌸 HERO SECTION */
 .hero {
   display: flex;
   align-items: center;
   justify-content: center;
   background: #fff5f8;
-  padding: 3rem 2rem;
+  padding: 3rem 1.5rem;
   min-height: 80vh;
 }
 
@@ -66,7 +60,8 @@ header {
 }
 
 .hero-text {
-  flex: 1 1 400px;
+  flex: 1 1 350px;
+  text-align: left;
 }
 
 .hero-text h2 {
@@ -82,9 +77,10 @@ header {
 }
 
 .hero-gallery {
-  flex: 1 1 400px;
+  flex: 1 1 350px;
   overflow-x: auto;
   scroll-behavior: smooth;
+  padding-bottom: 0.5rem;
 }
 
 .photo-slider {
@@ -93,8 +89,8 @@ header {
 }
 
 .photo-slider img {
-  width: 250px;
-  height: 250px;
+  width: 220px;
+  height: 220px;
   object-fit: cover;
   border-radius: 15px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.1);
@@ -118,36 +114,46 @@ header {
   background: #ffdce9;
 }
 
+/* 🌸 MOBILE VIEW FIXES */
+@media (max-width: 768px) {
+  header {
+    padding: 1rem;
+  }
 
-.intro, .content {
-  max-width: 800px;
-  margin: 2rem auto;
-  padding: 1rem;
-}
+  .logo h1 {
+    font-size: 1.2rem;
+    text-align: center;
+    width: 100%;
+  }
 
-.profile-pic {
-  display: block;
-  margin: 0 auto 1rem;
-  border-radius: 50%;
-  width: 200px;
-}
+  .nav-links {
+    text-align: center;
+    width: 100%;
+    margin-top: 0.5rem;
+  }
 
-.post {
-  background-color: #fff;
-  padding: 1rem 1.5rem;
-  border-radius: 15px;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  margin-bottom: 1.5rem;
-}
+  .nav-links a {
+    margin: 0 8px;
+    font-size: 0.9rem;
+  }
 
-footer {
-  background: #f8c8dc;
-  text-align: center;
-  padding: 1rem 0;
-  font-size: 0.9rem;
-  margin-top: 2rem;
-}
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
 
-a {
-  color: #d63384;
+  .hero-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .photo-slider img {
+    width: 180px;
+    height: 180px;
+  }
 }
